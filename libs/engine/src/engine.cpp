@@ -1,7 +1,9 @@
+#include "owo/platform/window_config.hpp"
 #include <memory>
 #include <owo/config.hpp>
 #include <owo/engine.hpp>
 #include <owo/logger/logger.hpp>
+#include <owo/platform/window.hpp>
 #include <utility>
 
 namespace owo {
@@ -14,7 +16,18 @@ Engine::Engine(EngineConfig config)
 Engine::~Engine() = default;
 
 void Engine::Run() {
-  while (true) {
+
+  auto config = platform::WindowConfig{};
+
+  auto result = platform::Window::Create(config);
+
+  if (!result) {
+    return;
+  }
+
+  result.
+
+      while (true) {
     logger::Logger::Instance().Debug("UwU");
   }
 }

@@ -13,4 +13,4 @@ target_sources(owo
     include/owo/config.hpp
 )
 
-target_link_libraries(owo PRIVATE owo::logger)
+target_link_libraries(owo PRIVATE owo::logger owo::platform)

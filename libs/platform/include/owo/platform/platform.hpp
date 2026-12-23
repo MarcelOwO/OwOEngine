@@ -1,3 +1,7 @@
 #pragma once
 
-namespace owo::platform {}
+namespace owo::platform {
+void Initialize();
+
+void PumpEvents();
+} // namespace owo::platform
